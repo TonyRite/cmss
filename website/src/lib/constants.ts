@@ -124,25 +124,25 @@ export const HERO_SLIDES = [
     heading: "Harnessing expertise.",
     subheading:
       "With deep knowledge of maritime operations, security frameworks and local realities, CMSS combines global experience with regional insight.",
-    image: "/images/hero/slide-1.svg",
+    image: "/images/hero/slide-1.avif",
   },
   {
     heading: "Diverse cooperation opportunities.",
     subheading:
       "Whether through joint initiatives, training programs, or strategic partnerships, we provide flexible models of cooperation tailored to maritime needs.",
-    image: "/images/hero/slide-2.svg",
+    image: "/images/hero/slide-2.avif",
   },
   {
     heading: "Protecting our oceans.",
     subheading:
       "Advancing maritime safety, security, and environmental stewardship across Tanzania's marine and inland waters.",
-    image: "/images/hero/slide-3.svg",
+    image: "/images/hero/slide-3.avif",
   },
   {
     heading: "Building resilient futures.",
     subheading:
       "Fostering collaboration, building institutional capacity, and promoting evidence-based practices that safeguard ocean resources.",
-    image: "/images/hero/slide-4.svg",
+    image: "/images/hero/slide-4.avif",
   },
 ] as const;
 

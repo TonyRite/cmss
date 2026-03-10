@@ -23,10 +23,10 @@ const cards = [
 
 export default function MissionVision() {
   return (
-    <section className="relative py-32 bg-sand-50 overflow-hidden">
+    <section className="relative py-32 bg-ocean-100 overflow-hidden">
       {/* Background decoration */}
-      <div className="absolute top-0 right-0 w-[600px] h-[600px] rounded-full bg-ocean-100/40 blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
-      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full bg-ocean-200/30 blur-3xl translate-y-1/2 -translate-x-1/3 pointer-events-none" />
+      <div className="absolute top-0 right-0 w-[600px] h-[600px] rounded-full bg-ocean-200/60 blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none" />
+      <div className="absolute bottom-0 left-0 w-[400px] h-[400px] rounded-full bg-ocean-300/40 blur-3xl translate-y-1/2 -translate-x-1/3 pointer-events-none" />
 
       <div className="relative max-w-7xl mx-auto px-6 lg:px-8">
         <AnimatedSection className="text-center mb-20">

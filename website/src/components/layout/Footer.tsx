@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { SITE_CONFIG, SOCIAL_LINKS, NAV_ITEMS, PARTNERS } from "@/lib/constants";
 import {
   FaLinkedinIn,
@@ -29,17 +30,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
           {/* Brand Column */}
           <div className="lg:col-span-1">
-            <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-xl bg-ocean-400/20 flex items-center justify-center">
-                <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2">
-                  <path d="M2 12c2-3 4-4 6-4s4 2 6 2 4-2 6-4" className="stroke-ocean-400" />
-                  <path d="M2 16c2-3 4-4 6-4s4 2 6 2 4-2 6-4" className="stroke-ocean-400" opacity="0.5" />
-                </svg>
-              </div>
-              <div>
-                <span className="text-xl font-bold">CMSS</span>
-                <span className="block text-[10px] text-ocean-400 tracking-wider uppercase">Tanzania</span>
-              </div>
+            <div className="mb-6">
+              <Image
+                src="/images/logo.png"
+                alt="CMSS Tanzania"
+                width={500}
+                height={140}
+                className="h-20 lg:h-24 w-auto brightness-0 invert"
+              />
             </div>
             <p className="text-white/50 text-sm leading-relaxed mb-6">
               {SITE_CONFIG.description}

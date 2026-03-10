@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X, ChevronDown } from "lucide-react";
@@ -39,53 +40,28 @@ export default function Navbar() {
         transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${
           isScrolled
-            ? "bg-white/80 backdrop-blur-xl shadow-lg shadow-ocean-900/5 border-b border-ocean-100/50"
+            ? "bg-white/60 backdrop-blur-2xl saturate-150 shadow-lg shadow-ocean-900/5 border-b border-white/30"
             : "bg-transparent"
         }`}
       >
         <nav className="max-w-7xl mx-auto px-6 lg:px-8">
-          <div className="flex items-center justify-between h-20">
+          <div className="flex items-center h-28">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-3 group">
-              <div
-                className={`w-10 h-10 rounded-xl flex items-center justify-center transition-all duration-300 ${
-                  isScrolled
-                    ? "bg-ocean-400 shadow-md shadow-ocean-400/20"
-                    : "bg-white/20 backdrop-blur-sm"
+            <Link href="/" className="flex items-center group shrink-0">
+              <Image
+                src="/images/logo.png"
+                alt="CMSS - Centre for Maritime Safety & Security in Tanzania"
+                width={500}
+                height={140}
+                priority
+                className={`h-20 lg:h-24 w-auto transition-all duration-300 ${
+                  isScrolled ? "lg:h-20" : "brightness-0 invert"
                 }`}
-              >
-                <svg viewBox="0 0 24 24" className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth="2">
-                  <path
-                    d="M2 12c2-3 4-4 6-4s4 2 6 2 4-2 6-4"
-                    className={isScrolled ? "stroke-white" : "stroke-white"}
-                  />
-                  <path
-                    d="M2 16c2-3 4-4 6-4s4 2 6 2 4-2 6-4"
-                    className={isScrolled ? "stroke-white" : "stroke-white"}
-                    opacity="0.5"
-                  />
-                </svg>
-              </div>
-              <div className="flex flex-col">
-                <span
-                  className={`text-xl font-bold tracking-tight transition-colors duration-300 ${
-                    isScrolled ? "text-ocean-900" : "text-white"
-                  }`}
-                >
-                  CMSS
-                </span>
-                <span
-                  className={`text-[10px] font-medium tracking-wider uppercase transition-colors duration-300 leading-tight ${
-                    isScrolled ? "text-ocean-500" : "text-white/60"
-                  }`}
-                >
-                  Tanzania
-                </span>
-              </div>
+              />
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden lg:flex items-center gap-1">
+            <div className="hidden lg:flex items-center gap-1 ml-auto">
               {NAV_ITEMS.map((item) => (
                 <div
                   key={item.label}
