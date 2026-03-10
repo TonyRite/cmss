@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#020810"/>
+      <stop offset="30%" stop-color="#051525"/>
+      <stop offset="60%" stop-color="#0a2240"/>
+      <stop offset="100%" stop-color="#0e3058"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="30%" cy="60%" r="50%">
+      <stop offset="0%" stop-color="#1a4a7a" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#020810" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bubble-shine" cx="35%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg4)"/>
+  <rect width="1920" height="1080" fill="url(#glow4)"/>
+  <!-- Bioluminescent glow spots -->
+  <circle cx="400" cy="600" r="150" fill="#1a5a8a" opacity="0.04"/>
+  <circle cx="1400" cy="400" r="200" fill="#1a4a7a" opacity="0.03"/>
+  <circle cx="800" cy="800" r="120" fill="#2a6a9a" opacity="0.03"/>
+  <!-- Large bubble cluster - left area -->
+  <g>
+    <circle cx="300" cy="750" r="35" fill="none" stroke="#4a8ab5" stroke-width="1.5" opacity="0.15"/>
+    <circle cx="300" cy="750" r="35" fill="url(#bubble-shine)"/>
+    <circle cx="330" cy="680" r="22" fill="none" stroke="#4a8ab5" stroke-width="1.2" opacity="0.12"/>
+    <circle cx="330" cy="680" r="22" fill="url(#bubble-shine)" opacity="0.7"/>
+    <circle cx="290" cy="620" r="15" fill="none" stroke="#4a8ab5" stroke-width="1" opacity="0.1"/>
+    <circle cx="310" cy="560" r="10" fill="none" stroke="#4a8ab5" stroke-width="0.8" opacity="0.08"/>
+    <circle cx="320" cy="510" r="7" fill="none" stroke="#4a8ab5" stroke-width="0.6" opacity="0.07"/>
+    <circle cx="305" cy="470" r="5" fill="none" stroke="#4a8ab5" stroke-width="0.5" opacity="0.06"/>
+  </g>
+  <!-- Medium bubble cluster - center -->
+  <g>
+    <circle cx="960" cy="850" r="28" fill="none" stroke="#5a9ac5" stroke-width="1.3" opacity="0.13"/>
+    <circle cx="960" cy="850" r="28" fill="url(#bubble-shine)" opacity="0.8"/>
+    <circle cx="940" cy="780" r="20" fill="none" stroke="#5a9ac5" stroke-width="1" opacity="0.11"/>
+    <circle cx="940" cy="780" r="20" fill="url(#bubble-shine)" opacity="0.6"/>
+    <circle cx="970" cy="720" r="14" fill="none" stroke="#5a9ac5" stroke-width="0.8" opacity="0.09"/>
+    <circle cx="955" cy="665" r="9" fill="none" stroke="#5a9ac5" stroke-width="0.6" opacity="0.07"/>
+    <circle cx="965" cy="620" r="6" fill="none" stroke="#5a9ac5" stroke-width="0.5" opacity="0.06"/>
+  </g>
+  <!-- Small bubble cluster - right area -->
+  <g>
+    <circle cx="1500" cy="900" r="25" fill="none" stroke="#4a8ab5" stroke-width="1.2" opacity="0.12"/>
+    <circle cx="1500" cy="900" r="25" fill="url(#bubble-shine)" opacity="0.7"/>
+    <circle cx="1520" cy="840" r="18" fill="none" stroke="#4a8ab5" stroke-width="1" opacity="0.1"/>
+    <circle cx="1490" cy="780" r="12" fill="none" stroke="#4a8ab5" stroke-width="0.8" opacity="0.08"/>
+    <circle cx="1510" cy="730" r="8" fill="none" stroke="#4a8ab5" stroke-width="0.6" opacity="0.07"/>
+    <circle cx="1500" cy="690" r="5" fill="none" stroke="#4a8ab5" stroke-width="0.5" opacity="0.05"/>
+  </g>
+  <!-- Scattered individual bubbles -->
+  <circle cx="600" cy="400" r="4" fill="none" stroke="#4a8ab5" stroke-width="0.5" opacity="0.06"/>
+  <circle cx="750" cy="300" r="3" fill="none" stroke="#5a9ac5" stroke-width="0.4" opacity="0.05"/>
+  <circle cx="1200" cy="500" r="6" fill="none" stroke="#4a8ab5" stroke-width="0.6" opacity="0.07"/>
+  <circle cx="1100" cy="350" r="3.5" fill="none" stroke="#5a9ac5" stroke-width="0.4" opacity="0.05"/>
+  <circle cx="200" cy="300" r="5" fill="none" stroke="#4a8ab5" stroke-width="0.5" opacity="0.06"/>
+  <circle cx="1700" cy="550" r="4.5" fill="none" stroke="#5a9ac5" stroke-width="0.5" opacity="0.06"/>
+  <circle cx="500" cy="200" r="3" fill="none" stroke="#4a8ab5" stroke-width="0.4" opacity="0.04"/>
+  <circle cx="1350" cy="250" r="2.5" fill="none" stroke="#5a9ac5" stroke-width="0.3" opacity="0.04"/>
+  <!-- Tiny bioluminescent particles -->
+  <circle cx="180" cy="450" r="1.5" fill="#6abae0" opacity="0.15"/>
+  <circle cx="520" cy="650" r="1" fill="#6abae0" opacity="0.12"/>
+  <circle cx="870" cy="500" r="1.5" fill="#5aaad0" opacity="0.1"/>
+  <circle cx="1150" cy="700" r="1" fill="#6abae0" opacity="0.12"/>
+  <circle cx="1600" cy="450" r="1.5" fill="#5aaad0" opacity="0.1"/>
+  <circle cx="1300" cy="850" r="1" fill="#6abae0" opacity="0.13"/>
+  <circle cx="700" cy="900" r="1.5" fill="#5aaad0" opacity="0.11"/>
+  <circle cx="400" cy="150" r="1" fill="#6abae0" opacity="0.08"/>
+  <circle cx="1750" cy="300" r="1.2" fill="#5aaad0" opacity="0.09"/>
+</svg>

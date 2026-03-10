@@ -1,0 +1,160 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Ocean Color Palette */
+  --color-ocean-50: #e8f4f8;
+  --color-ocean-100: #d1e9f1;
+  --color-ocean-200: #a3d3e3;
+  --color-ocean-300: #75bdd5;
+  --color-ocean-400: #5f99b8;
+  --color-ocean-500: #4a7a94;
+  --color-ocean-600: #3a6178;
+  --color-ocean-700: #2d4c5e;
+  --color-ocean-800: #1a3344;
+  --color-ocean-900: #0c2340;
+  --color-ocean-950: #061525;
+
+  /* Neutral tones */
+  --color-sand-50: #faf8f5;
+  --color-sand-100: #f5f0eb;
+  --color-sand-200: #e8dfd5;
+  --color-sand-300: #d4c7b8;
+
+  /* Semantic */
+  --color-background: #ffffff;
+  --color-foreground: #1a1a2e;
+  --color-muted: #64748b;
+  --color-border: #e2e8f0;
+
+  /* Fonts */
+  --font-sans: var(--font-inter);
+
+  /* Custom animations */
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-marquee-reverse: marquee-reverse 40s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-wave: wave 8s ease-in-out infinite;
+  --animate-fade-in: fadeIn 0.6s ease-out forwards;
+  --animate-slide-up: slideUp 0.6s ease-out forwards;
+}
+
+/* Keyframes */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes marquee-reverse {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes wave {
+  0%, 100% { transform: translateX(0) translateY(0); }
+  25% { transform: translateX(-5px) translateY(-3px); }
+  50% { transform: translateX(0) translateY(-5px); }
+  75% { transform: translateX(5px) translateY(-3px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes bubble {
+  0% { transform: translateY(100%) scale(0); opacity: 0; }
+  10% { opacity: 0.4; }
+  100% { transform: translateY(-100vh) scale(1); opacity: 0; }
+}
+
+/* Base styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Selection color */
+::selection {
+  background-color: #5f99b8;
+  color: white;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #5f99b8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4a7a94;
+}
+
+/* Glass morphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.glass-dark {
+  background: rgba(12, 35, 64, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* 3D card tilt base */
+.card-3d {
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #5f99b8 0%, #e8f4f8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Ocean gradient backgrounds */
+.ocean-gradient {
+  background: linear-gradient(180deg, #0c2340 0%, #1a3344 40%, #5f99b8 100%);
+}
+
+.ocean-gradient-light {
+  background: linear-gradient(180deg, #e8f4f8 0%, #ffffff 100%);
+}
+
+/* Bubble particle */
+.bubble {
+  position: absolute;
+  background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+  border-radius: 50%;
+  animation: bubble linear infinite;
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a1628"/>
+      <stop offset="40%" stop-color="#0d2137"/>
+      <stop offset="70%" stop-color="#134e5e"/>
+      <stop offset="100%" stop-color="#1a7a6d"/>
+    </linearGradient>
+    <linearGradient id="wave1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a7a6d" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#0d2137" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="wave2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2d9b8a" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#134e5e" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="wave3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d2137" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#1a7a6d" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg1)"/>
+  <!-- Large wave layer 1 -->
+  <path d="M0,450 C160,380 320,500 480,420 C640,340 800,480 960,400 C1120,320 1280,460 1440,380 C1600,300 1760,440 1920,360 L1920,1080 L0,1080 Z" fill="url(#wave1)"/>
+  <!-- Wave layer 2 -->
+  <path d="M0,550 C200,490 400,600 600,530 C800,460 1000,580 1200,510 C1400,440 1600,570 1920,480 L1920,1080 L0,1080 Z" fill="url(#wave2)"/>
+  <!-- Wave layer 3 -->
+  <path d="M0,680 C240,620 480,720 720,660 C960,600 1200,710 1440,650 C1680,590 1800,680 1920,640 L1920,1080 L0,1080 Z" fill="url(#wave3)"/>
+  <!-- Subtle wave crests -->
+  <path d="M0,780 C300,740 600,800 900,760 C1200,720 1500,790 1920,750 L1920,1080 L0,1080 Z" fill="#0a1628" opacity="0.3"/>
+  <!-- Foam highlights -->
+  <ellipse cx="300" cy="455" rx="120" ry="4" fill="#ffffff" opacity="0.08"/>
+  <ellipse cx="750" cy="420" rx="90" ry="3" fill="#ffffff" opacity="0.06"/>
+  <ellipse cx="1200" cy="440" rx="100" ry="3" fill="#ffffff" opacity="0.07"/>
+  <ellipse cx="1650" cy="390" rx="80" ry="3" fill="#ffffff" opacity="0.05"/>
+  <!-- Subtle light rays from above -->
+  <polygon points="400,0 500,500 300,500" fill="#ffffff" opacity="0.015"/>
+  <polygon points="900,0 1020,600 800,600" fill="#ffffff" opacity="0.012"/>
+  <polygon points="1400,0 1500,450 1300,450" fill="#ffffff" opacity="0.01"/>
+  <!-- Deep particles -->
+  <circle cx="200" cy="900" r="2" fill="#2d9b8a" opacity="0.3"/>
+  <circle cx="600" cy="850" r="1.5" fill="#2d9b8a" opacity="0.25"/>
+  <circle cx="1100" cy="920" r="2.5" fill="#1a7a6d" opacity="0.2"/>
+  <circle cx="1500" cy="870" r="1.8" fill="#2d9b8a" opacity="0.22"/>
+  <circle cx="1750" cy="950" r="2" fill="#1a7a6d" opacity="0.18"/>
+</svg>
